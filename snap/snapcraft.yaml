@@ -1,0 +1,28 @@
+name: appliance-cost
+base: core24
+version: '1.0.0'
+summary: Running cost of electric appliances
+description: |
+  Works out what an electric appliance costs to run, per day, week, month and
+  year. Enter the power in watts and the hours of use, or the yearly kWh from
+  the energy label. It also compares two appliances and shows when a dearer,
+  more economical one pays back.
+
+  You enter the price of 1 kWh from your own bill. The tool works offline and
+  needs no permissions. Made by buiciai.lt, a Lithuanian shop for the home.
+website: https://buiciai.lt/
+source-code: https://github.com/ello-lithuania/appliance-cost
+issues: https://github.com/ello-lithuania/appliance-cost/issues
+contact: info@buiciai.lt
+license: MIT
+grade: stable
+confinement: strict
+
+apps:
+  appliance-cost:
+    command: bin/appliance-cost
+
+parts:
+  appliance-cost:
+    plugin: python
+    source: .

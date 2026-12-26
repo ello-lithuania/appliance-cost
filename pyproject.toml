@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "appliance-cost"
+version = "1.0.0"
+description = "Running cost of electric appliances"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "buiciai.lt", email = "info@buiciai.lt" }]
+
+[project.urls]
+Homepage = "https://buiciai.lt/"
+Source = "https://github.com/ello-lithuania/appliance-cost"
+
+[project.scripts]
+appliance-cost = "appliance_cost.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
