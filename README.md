@@ -23,4 +23,19 @@ A month is one twelfth of a 365-day year.
 
 From source: `pip install .` (Python 3.9 or newer, no dependencies). A snap recipe is in `snap/`.
 
+## D library
+
+The same calculations for D programs: `dub add appliance-cost`.
+
+```d
+import appliance_cost;
+import std.stdio;
+
+void main()
+{
+    auto s = summary(energyKwh(2000, 1.5), 0.25); // watts, hours a day, price per kWh
+    writefln("%.0f kWh and %.2f a year", s.year.kwh, s.year.cost);
+}
+```
+
 Made by [buiciai.lt](https://buiciai.lt/), a Lithuanian shop for the home. MIT licence.
