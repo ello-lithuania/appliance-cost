@@ -1,0 +1,20 @@
+version: "1.0.0"
+description: "Running cost of an electric appliance per day, month and year from its power and hours of use. Plain C99, no allocations."
+url: https://buiciai.lt/
+repository: https://github.com/ello-lithuania/appliance-cost.git
+repository_info:
+  path: c
+issues: https://github.com/ello-lithuania/appliance-cost/issues
+license: MIT
+tags:
+  - energy
+  - electricity
+  - cost
+  - power
+dependencies:
+  idf: ">=5.0"
+files:
+  exclude:
+    - "test/**/*"
+examples:
+  - path: ./examples/basic
