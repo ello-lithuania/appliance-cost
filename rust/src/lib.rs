@@ -78,7 +78,7 @@ pub fn payback_years(extra_price: f64, yearly_saving: f64) -> Result<Option<f64>
         "price difference must be zero or more",
     )?;
     ensure(yearly_saving.is_finite(), "saving must be a number")?;
-    Ok((yearly_saving > 0.0).then(|| extra_price / yearly_saving))
+    Ok((yearly_saving > 0.0).then_some(extra_price / yearly_saving))
 }
 
 #[cfg(test)]
