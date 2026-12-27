@@ -1,0 +1,20 @@
+{
+	"name": "appliance-cost",
+	"url": "https://buiciai.lt/",
+	"license": "MIT",
+	"tags": [
+		"energy",
+		"electricity",
+		"math",
+		"calculator",
+		"cross"
+	],
+	"description": "Electricity use and running cost of home appliances. No dependencies.",
+	"version": "1.0.0",
+	"classPath": "src/",
+	"releasenote": "First version.",
+	"contributors": [
+		"ellolt"
+	],
+	"dependencies": {}
+}
