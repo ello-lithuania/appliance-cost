@@ -1,6 +1,6 @@
 [package]
 name = "ello-lithuania/appliance-cost"
-version = "1.0.0"
+version = "1.0.1"
 description = "What an electric appliance costs to run"
 license = "MIT"
 license-file = "LICENSE"

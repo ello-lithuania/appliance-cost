@@ -29,4 +29,4 @@ The tool is a few plain Python files that run on the `python/python` package. It
 
 Source: https://github.com/ello-lithuania/appliance-cost
 
-Made for buiciai.lt, a Lithuanian shop for the home.
+Made for [buiciai.lt](https://buiciai.lt/), a Lithuanian shop for the home.
