@@ -3,7 +3,7 @@ description: "Running cost of an electric appliance per day, month and year from
 url: https://buiciai.lt/
 repository: https://github.com/ello-lithuania/appliance-cost.git
 repository_info:
-  path: c
+  path: c/appliance-cost
 issues: https://github.com/ello-lithuania/appliance-cost/issues
 license: MIT
 tags:
