@@ -1,0 +1,10 @@
+site_name: Appliance cost guide
+site_description: How to work out what an electric appliance costs to run
+site_url: https://appliance-cost.readthedocs.io/en/latest/
+repo_url: https://github.com/ello-lithuania/appliance-cost
+theme: readthedocs
+exclude_docs: requirements.txt
+nav:
+  - Overview: index.md
+  - Working out the cost: guide.md
+  - Python library: library.md
