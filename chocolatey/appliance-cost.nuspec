@@ -4,9 +4,9 @@
     <id>appliance-cost</id>
     <version>1.0.0</version>
     <title>Appliance Cost (electricity cost calculator)</title>
-    <authors>buiciai.lt</authors>
+    <authors>ello-lithuania</authors>
     <owners>ello-lithuania</owners>
-    <projectUrl>https://buiciai.lt/</projectUrl>
+    <projectUrl>https://github.com/ello-lithuania/appliance-cost</projectUrl>
     <projectSourceUrl>https://github.com/ello-lithuania/appliance-cost</projectSourceUrl>
     <packageSourceUrl>https://github.com/ello-lithuania/appliance-cost/tree/main/chocolatey</packageSourceUrl>
     <docsUrl>https://github.com/ello-lithuania/appliance-cost#readme</docsUrl>
@@ -23,7 +23,7 @@
 
 The price of 1 kWh comes from your own bill; no price is built in.
 
-The tool needs no network access. Made by [buiciai.lt](https://buiciai.lt/), a Lithuanian home and household shop. MIT licence.</description>
+The tool needs no network access. MIT licence.</description>
     <releaseNotes>https://github.com/ello-lithuania/appliance-cost/releases</releaseNotes>
   </metadata>
   <files>
