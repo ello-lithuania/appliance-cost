@@ -1,0 +1,12 @@
+Name: appliance-cost
+Version: 1.0.0
+Date: 2026-12-27
+Author: Justas Arbatauskis
+Maintainer: Justas Arbatauskis (https://buiciai.lt/)
+Title: Running cost of home appliances
+Description: Calculate how much electricity a home appliance uses, what it costs in a
+ day, week, month and year, and when a more efficient model pays for itself.
+Categories: Units
+License: MIT
+Url: https://buiciai.lt/
+Depends: octave (>= 7.1.0)
