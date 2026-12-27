@@ -23,6 +23,16 @@ A month is one twelfth of a 365-day year.
 
 From source: `pip install .` (Python 3.9 or newer, no dependencies). A snap recipe is in `snap/`.
 
+## R package
+
+```r
+install.packages("appliancecost", repos = c("https://ello-lithuania.r-universe.dev", "https://cloud.r-project.org"))
+library(appliancecost)
+kwh <- energy_kwh(1500, hours = 2)     # 3 kWh a day
+running_cost(kwh, price = 0.25)        # day, week, month, year
+payback_years(120, yearly_saving = 40) # 3 years
+```
+
 ## D library
 
 The same calculations for D programs: `dub add appliance-cost`.

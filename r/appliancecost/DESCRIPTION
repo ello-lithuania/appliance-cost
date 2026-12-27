@@ -1,0 +1,16 @@
+Package: appliancecost
+Type: Package
+Title: Running Cost of Home Appliances
+Version: 1.0.0
+Authors@R: c(
+    person("Justas", "Arbatauskis", email = "info@buiciai.lt", role = c("aut", "cre")),
+    person("Buiciai.lt", role = "cph"))
+Description: Turns the power of a home appliance and its hours of use into energy and
+    money a day, a week, a month and a year, and tells how fast a more
+    efficient model pays for itself. Made for the home goods shop
+    <https://buiciai.lt/>.
+License: MIT + file LICENSE
+URL: https://buiciai.lt/, https://github.com/ello-lithuania/appliance-cost
+BugReports: https://github.com/ello-lithuania/appliance-cost/issues
+Encoding: UTF-8
+Language: en-GB
