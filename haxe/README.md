@@ -14,4 +14,4 @@ Inputs that make no sense throw a `haxe.Exception` instead of giving a wrong num
 
 Source: https://github.com/ello-lithuania/appliance-cost
 
-Made by [buiciai.lt](https://buiciai.lt/), a Lithuanian shop for the home. MIT licence.
+Made by [buiciai.lt](https://buiciai.lt/), a Lithuanian shop for the home, including [fans](https://buiciai.lt/produkto-kategorija/ventiliatoriai/) (in Lithuanian). MIT licence.
