@@ -1,0 +1,25 @@
+[package]
+name = "ello-lithuania/appliance-cost"
+version = "1.0.0"
+description = "What an electric appliance costs to run"
+license = "MIT"
+license-file = "LICENSE"
+readme = "README.md"
+repository = "https://github.com/ello-lithuania/appliance-cost"
+homepage = "https://buiciai.lt/"
+entrypoint = "appliance-cost"
+
+[dependencies]
+"python/python" = "3"
+
+[fs]
+"/app" = "app"
+
+[[command]]
+name = "appliance-cost"
+module = "python/python:python"
+runner = "https://webc.org/runner/wasi"
+
+[command.annotations.wasi]
+main-args = ["-m", "appliance_cost.cli"]
+env = ["PYTHONPATH=/app"]
