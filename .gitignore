@@ -12,3 +12,5 @@ dub.selections.json
 appliance-cost-test-*
 /rust/target/
 /rust/Cargo.lock
+/clojure/target/
+/clojure/.cpcache/
