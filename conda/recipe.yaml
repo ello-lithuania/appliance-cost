@@ -1,0 +1,49 @@
+context:
+  version: "1.0.0"
+
+package:
+  name: appliance-cost
+  version: ${{ version }}
+
+source:
+  path: ..
+
+build:
+  number: 0
+  noarch: python
+  script: python -m pip install . --no-deps --no-build-isolation -vv
+  python:
+    entry_points:
+      - appliance-cost = appliance_cost.cli:main
+
+requirements:
+  host:
+    - python >=3.9
+    - pip
+    - setuptools >=61
+  run:
+    - python >=3.9
+
+tests:
+  - python:
+      imports:
+        - appliance_cost
+        - appliance_cost.cli
+  - script:
+      - appliance-cost --help
+      - python tests/test_all.py
+    files:
+      source:
+        - tests/
+
+about:
+  homepage: https://buiciai.lt/
+  repository: https://github.com/ello-lithuania/appliance-cost
+  documentation: https://github.com/ello-lithuania/appliance-cost#readme
+  license: MIT
+  license_file: LICENSE
+  summary: Work out the electricity use and running cost of home appliances
+  description: |
+    Works out the energy use and running cost of home appliances from their power, time in use and electricity price, as a Python library and a command.
+
+    Made by [buiciai.lt](https://buiciai.lt/), a Lithuanian shop for the home, including [fans](https://buiciai.lt/produkto-kategorija/ventiliatoriai/) (in Lithuanian).
