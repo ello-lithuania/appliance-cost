@@ -1,0 +1,19 @@
+[package]
+name = "appliance-cost-cli"
+version = "1.0.0"
+edition = "2021"
+publish = false
+description = "Works out what an electric appliance costs to run."
+license = "MIT"
+repository = "https://github.com/ello-lithuania/appliance-cost"
+
+[[bin]]
+name = "appliance-cost"
+path = "src/main.rs"
+
+[dependencies]
+appliance-cost = { path = "../rust" }
+
+[profile.release]
+strip = true
+lto = true

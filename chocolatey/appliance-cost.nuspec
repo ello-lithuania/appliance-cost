@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>appliance-cost</id>
+    <version>1.0.0</version>
+    <title>Appliance Cost (electricity cost calculator)</title>
+    <authors>buiciai.lt</authors>
+    <owners>ello-lithuania</owners>
+    <projectUrl>https://buiciai.lt/</projectUrl>
+    <projectSourceUrl>https://github.com/ello-lithuania/appliance-cost</projectSourceUrl>
+    <packageSourceUrl>https://github.com/ello-lithuania/appliance-cost/tree/main/chocolatey</packageSourceUrl>
+    <docsUrl>https://github.com/ello-lithuania/appliance-cost#readme</docsUrl>
+    <bugTrackerUrl>https://github.com/ello-lithuania/appliance-cost/issues</bugTrackerUrl>
+    <licenseUrl>https://github.com/ello-lithuania/appliance-cost/blob/main/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <tags>electricity energy cost appliance calculator cli</tags>
+    <summary>Works out what an electric appliance costs to run.</summary>
+    <description>Small offline command line tool that works out what an electric appliance costs to run.
+
+- `appliance-cost use 2000 1.5 --price 0.25` - 2000 W for 1.5 hours a day
+- `appliance-cost label 180 --price 0.25` - from the yearly kWh on the energy label
+- `appliance-cost compare 300 180 --price 0.25 --extra 90` - whether the economical appliance pays back
+
+The price of 1 kWh comes from your own bill; no price is built in.
+
+The tool needs no network access. Made by [buiciai.lt](https://buiciai.lt/), a Lithuanian home and household shop. MIT licence.</description>
+    <releaseNotes>https://github.com/ello-lithuania/appliance-cost/releases</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

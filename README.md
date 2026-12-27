@@ -52,4 +52,8 @@ void main()
 
 The same calculations for Rust programs are in [`rust/`](rust/).
 
+## Windows program
+
+`choco install appliance-cost` once the package is approved, or the zip from the [releases](https://github.com/ello-lithuania/appliance-cost/releases). The source is in [`chocolatey/`](chocolatey/).
+
 Made by [buiciai.lt](https://buiciai.lt/), a Lithuanian shop for the home. MIT licence.
